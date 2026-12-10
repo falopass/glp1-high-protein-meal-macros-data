@@ -1,0 +1,2550 @@
+{
+  "count": 145,
+  "meals": [
+    {
+      "id": "greek-yogurt-bowl",
+      "name": "High-Protein Blueberry Greek Yogurt Bowl",
+      "slots": [
+        "morning",
+        "afternoon",
+        "late"
+      ],
+      "prep_minutes": 3,
+      "no_cook": true,
+      "temp": "cold",
+      "queasy_safe": true,
+      "low_appetite_safe": true,
+      "protein_g": 19,
+      "fiber_g": 2,
+      "kcal": 159,
+      "cuisine": "american"
+    },
+    {
+      "id": "cottage-peaches",
+      "name": "High-Protein Cottage Cheese & Peach Bowl",
+      "slots": [
+        "morning",
+        "afternoon",
+        "late"
+      ],
+      "prep_minutes": 4,
+      "no_cook": true,
+      "temp": "cold",
+      "queasy_safe": true,
+      "low_appetite_safe": true,
+      "protein_g": 22,
+      "fiber_g": 1,
+      "kcal": 152,
+      "cuisine": "american"
+    },
+    {
+      "id": "egg-bites",
+      "name": "High-Protein Spinach & Mozzarella Egg Bites",
+      "slots": [
+        "morning",
+        "afternoon",
+        "late"
+      ],
+      "prep_minutes": 12,
+      "no_cook": false,
+      "temp": "warm",
+      "queasy_safe": true,
+      "low_appetite_safe": true,
+      "protein_g": 23,
+      "fiber_g": 0,
+      "kcal": 221,
+      "cuisine": "american"
+    },
+    {
+      "id": "turkey-rollups",
+      "name": "No-Cook Turkey & Cucumber Roll-Ups",
+      "slots": [
+        "midday",
+        "afternoon",
+        "late"
+      ],
+      "prep_minutes": 5,
+      "no_cook": true,
+      "temp": "cold",
+      "queasy_safe": false,
+      "low_appetite_safe": true,
+      "protein_g": 21,
+      "fiber_g": 3,
+      "kcal": 180,
+      "cuisine": "american"
+    },
+    {
+      "id": "chicken-broth-cup",
+      "name": "Gentle Chicken & Rice Soup Cup (Queasy-Safe)",
+      "slots": [
+        "midday",
+        "afternoon",
+        "evening",
+        "late"
+      ],
+      "prep_minutes": 6,
+      "no_cook": false,
+      "temp": "warm",
+      "queasy_safe": true,
+      "low_appetite_safe": true,
+      "protein_g": 22,
+      "fiber_g": 0,
+      "kcal": 168,
+      "cuisine": "american"
+    },
+    {
+      "id": "shrimp-tacos",
+      "name": "Two Shrimp & Avocado Tacos",
+      "slots": [
+        "midday",
+        "evening"
+      ],
+      "prep_minutes": 8,
+      "no_cook": false,
+      "temp": "warm",
+      "queasy_safe": false,
+      "low_appetite_safe": true,
+      "protein_g": 24,
+      "fiber_g": 6,
+      "kcal": 292,
+      "cuisine": "mexican"
+    },
+    {
+      "id": "tuna-cucumber",
+      "name": "Tuna & Cucumber Bites",
+      "slots": [
+        "midday",
+        "afternoon",
+        "late"
+      ],
+      "prep_minutes": 6,
+      "no_cook": true,
+      "temp": "cold",
+      "queasy_safe": false,
+      "low_appetite_safe": true,
+      "protein_g": 25,
+      "fiber_g": 0,
+      "kcal": 128,
+      "cuisine": "american"
+    },
+    {
+      "id": "protein-smoothie",
+      "name": "Low-Volume Strawberry Protein Smoothie",
+      "slots": [
+        "morning",
+        "afternoon",
+        "late"
+      ],
+      "prep_minutes": 5,
+      "no_cook": true,
+      "temp": "cold",
+      "queasy_safe": true,
+      "low_appetite_safe": true,
+      "protein_g": 26,
+      "fiber_g": 2,
+      "kcal": 187,
+      "cuisine": "american"
+    },
+    {
+      "id": "edamame-cup",
+      "name": "Warm Shelled Edamame Cup",
+      "slots": [
+        "midday",
+        "afternoon",
+        "late"
+      ],
+      "prep_minutes": 6,
+      "no_cook": false,
+      "temp": "warm",
+      "queasy_safe": false,
+      "low_appetite_safe": true,
+      "protein_g": 18,
+      "fiber_g": 8,
+      "kcal": 189,
+      "cuisine": "asian"
+    },
+    {
+      "id": "salmon-rice-bowl",
+      "name": "Salmon & Rice Bowl",
+      "slots": [
+        "midday",
+        "evening"
+      ],
+      "prep_minutes": 7,
+      "no_cook": false,
+      "temp": "warm",
+      "queasy_safe": true,
+      "low_appetite_safe": true,
+      "protein_g": 25,
+      "fiber_g": 2,
+      "kcal": 294,
+      "cuisine": "american"
+    },
+    {
+      "id": "banana-almond-yogurt",
+      "name": "Banana & Almond Yogurt",
+      "slots": [
+        "morning",
+        "afternoon",
+        "late"
+      ],
+      "prep_minutes": 4,
+      "no_cook": true,
+      "temp": "cold",
+      "queasy_safe": true,
+      "low_appetite_safe": true,
+      "protein_g": 21,
+      "fiber_g": 3,
+      "kcal": 249,
+      "cuisine": "american"
+    },
+    {
+      "id": "maple-oat-yogurt",
+      "name": "High-Protein Maple Cinnamon Yogurt Oats (No Powder)",
+      "slots": [
+        "morning",
+        "afternoon",
+        "late"
+      ],
+      "prep_minutes": 3,
+      "no_cook": true,
+      "temp": "cold",
+      "queasy_safe": true,
+      "low_appetite_safe": true,
+      "protein_g": 20,
+      "fiber_g": 3,
+      "kcal": 197,
+      "cuisine": "american"
+    },
+    {
+      "id": "raspberry-ricotta",
+      "name": "Raspberry Ricotta Cup",
+      "slots": [
+        "morning",
+        "afternoon",
+        "late"
+      ],
+      "prep_minutes": 3,
+      "no_cook": true,
+      "temp": "cold",
+      "queasy_safe": true,
+      "low_appetite_safe": true,
+      "protein_g": 19,
+      "fiber_g": 2,
+      "kcal": 261,
+      "cuisine": "italian"
+    },
+    {
+      "id": "cottage-applesauce",
+      "name": "High-Protein Apple Cinnamon Cottage Cheese Bowl",
+      "slots": [
+        "morning",
+        "afternoon",
+        "late"
+      ],
+      "prep_minutes": 3,
+      "no_cook": true,
+      "temp": "cold",
+      "queasy_safe": true,
+      "low_appetite_safe": true,
+      "protein_g": 21,
+      "fiber_g": 1,
+      "kcal": 150,
+      "cuisine": "american"
+    },
+    {
+      "id": "cottage-berry-toast",
+      "name": "Cottage Cheese & Berry Toast",
+      "slots": [
+        "morning",
+        "afternoon",
+        "late"
+      ],
+      "prep_minutes": 6,
+      "no_cook": false,
+      "temp": "room",
+      "queasy_safe": true,
+      "low_appetite_safe": true,
+      "protein_g": 18,
+      "fiber_g": 3,
+      "kcal": 183,
+      "cuisine": "american"
+    },
+    {
+      "id": "eggs-cheddar",
+      "name": "Egg & Cheddar Snack Plate",
+      "slots": [
+        "morning",
+        "midday",
+        "late"
+      ],
+      "prep_minutes": 4,
+      "no_cook": true,
+      "temp": "cold",
+      "queasy_safe": true,
+      "low_appetite_safe": true,
+      "protein_g": 19,
+      "fiber_g": 0,
+      "kcal": 296,
+      "cuisine": "american"
+    },
+    {
+      "id": "egg-avocado-toast",
+      "name": "Egg & Avocado Toast",
+      "slots": [
+        "morning",
+        "midday"
+      ],
+      "prep_minutes": 6,
+      "no_cook": false,
+      "temp": "room",
+      "queasy_safe": false,
+      "low_appetite_safe": true,
+      "protein_g": 17,
+      "fiber_g": 4,
+      "kcal": 296,
+      "cuisine": "american"
+    },
+    {
+      "id": "egg-white-wrap",
+      "name": "Egg White & Spinach Wrap",
+      "slots": [
+        "morning",
+        "midday"
+      ],
+      "prep_minutes": 8,
+      "no_cook": false,
+      "temp": "warm",
+      "queasy_safe": true,
+      "low_appetite_safe": true,
+      "protein_g": 22,
+      "fiber_g": 1,
+      "kcal": 238,
+      "cuisine": "american"
+    },
+    {
+      "id": "egg-potato-cup",
+      "name": "Soft Eggs & Potato Cup",
+      "slots": [
+        "morning",
+        "midday",
+        "evening"
+      ],
+      "prep_minutes": 10,
+      "no_cook": false,
+      "temp": "warm",
+      "queasy_safe": true,
+      "low_appetite_safe": true,
+      "protein_g": 19,
+      "fiber_g": 1,
+      "kcal": 276,
+      "cuisine": "american"
+    },
+    {
+      "id": "chicken-avocado-wrap",
+      "name": "Chicken & Avocado Mini Wrap",
+      "slots": [
+        "midday",
+        "evening"
+      ],
+      "prep_minutes": 6,
+      "no_cook": true,
+      "temp": "cold",
+      "queasy_safe": false,
+      "low_appetite_safe": true,
+      "protein_g": 28,
+      "fiber_g": 4,
+      "kcal": 284,
+      "cuisine": "tex-mex"
+    },
+    {
+      "id": "chicken-rice-cup",
+      "name": "Chicken & Carrot Rice Cup",
+      "slots": [
+        "midday",
+        "evening",
+        "afternoon"
+      ],
+      "prep_minutes": 7,
+      "no_cook": false,
+      "temp": "warm",
+      "queasy_safe": true,
+      "low_appetite_safe": true,
+      "protein_g": 27,
+      "fiber_g": 1,
+      "kcal": 242,
+      "cuisine": "american"
+    },
+    {
+      "id": "chicken-potato-bowl",
+      "name": "Chicken & Mashed Potato Bowl",
+      "slots": [
+        "midday",
+        "evening",
+        "afternoon"
+      ],
+      "prep_minutes": 8,
+      "no_cook": false,
+      "temp": "warm",
+      "queasy_safe": true,
+      "low_appetite_safe": true,
+      "protein_g": 27,
+      "fiber_g": 2,
+      "kcal": 203,
+      "cuisine": "american"
+    },
+    {
+      "id": "chicken-saltines",
+      "name": "Shredded Chicken & Saltines (Nausea-Safe Snack)",
+      "slots": [
+        "midday",
+        "afternoon",
+        "late"
+      ],
+      "prep_minutes": 6,
+      "no_cook": true,
+      "temp": "cold",
+      "queasy_safe": true,
+      "low_appetite_safe": true,
+      "protein_g": 26,
+      "fiber_g": 0,
+      "kcal": 238,
+      "cuisine": "american"
+    },
+    {
+      "id": "turkey-rice-bowl",
+      "name": "Warm Turkey & Rice Bowl",
+      "slots": [
+        "midday",
+        "evening",
+        "afternoon"
+      ],
+      "prep_minutes": 6,
+      "no_cook": false,
+      "temp": "warm",
+      "queasy_safe": true,
+      "low_appetite_safe": true,
+      "protein_g": 21,
+      "fiber_g": 2,
+      "kcal": 252,
+      "cuisine": "american"
+    },
+    {
+      "id": "turkey-cheddar-crackers",
+      "name": "Turkey, Cheddar & Crackers",
+      "slots": [
+        "midday",
+        "afternoon",
+        "late"
+      ],
+      "prep_minutes": 4,
+      "no_cook": true,
+      "temp": "cold",
+      "queasy_safe": false,
+      "low_appetite_safe": true,
+      "protein_g": 18,
+      "fiber_g": 1,
+      "kcal": 202,
+      "cuisine": "american"
+    },
+    {
+      "id": "turkey-hummus-wrap",
+      "name": "Turkey & Hummus Mini Wrap",
+      "slots": [
+        "midday",
+        "evening"
+      ],
+      "prep_minutes": 5,
+      "no_cook": true,
+      "temp": "cold",
+      "queasy_safe": false,
+      "low_appetite_safe": true,
+      "protein_g": 24,
+      "fiber_g": 4,
+      "kcal": 281,
+      "cuisine": "mediterranean"
+    },
+    {
+      "id": "tuna-rice-cakes",
+      "name": "Tuna & Avocado Rice Cakes",
+      "slots": [
+        "midday",
+        "afternoon",
+        "late"
+      ],
+      "prep_minutes": 5,
+      "no_cook": true,
+      "temp": "room",
+      "queasy_safe": false,
+      "low_appetite_safe": true,
+      "protein_g": 24,
+      "fiber_g": 3,
+      "kcal": 230,
+      "cuisine": "american"
+    },
+    {
+      "id": "salmon-potato",
+      "name": "Salmon & Soft Potato Bowl",
+      "slots": [
+        "midday",
+        "evening",
+        "afternoon"
+      ],
+      "prep_minutes": 7,
+      "no_cook": false,
+      "temp": "warm",
+      "queasy_safe": true,
+      "low_appetite_safe": true,
+      "protein_g": 22,
+      "fiber_g": 1,
+      "kcal": 228,
+      "cuisine": "american"
+    },
+    {
+      "id": "salmon-corn-cup",
+      "name": "Salmon & Sweet Corn Cup",
+      "slots": [
+        "midday",
+        "evening"
+      ],
+      "prep_minutes": 7,
+      "no_cook": false,
+      "temp": "warm",
+      "queasy_safe": false,
+      "low_appetite_safe": true,
+      "protein_g": 24,
+      "fiber_g": 5,
+      "kcal": 256,
+      "cuisine": "american"
+    },
+    {
+      "id": "shrimp-rice-cup",
+      "name": "Shrimp & Zucchini Rice Cup",
+      "slots": [
+        "midday",
+        "evening"
+      ],
+      "prep_minutes": 8,
+      "no_cook": false,
+      "temp": "warm",
+      "queasy_safe": true,
+      "low_appetite_safe": true,
+      "protein_g": 22,
+      "fiber_g": 1,
+      "kcal": 255,
+      "cuisine": "american"
+    },
+    {
+      "id": "tofu-rice-bowl",
+      "name": "Soft Tofu & Rice Bowl",
+      "slots": [
+        "midday",
+        "evening",
+        "afternoon"
+      ],
+      "prep_minutes": 8,
+      "no_cook": false,
+      "temp": "warm",
+      "queasy_safe": true,
+      "low_appetite_safe": true,
+      "protein_g": 25,
+      "fiber_g": 5,
+      "kcal": 341,
+      "cuisine": "asian"
+    },
+    {
+      "id": "tofu-scramble",
+      "name": "Tofu & Spinach Scramble",
+      "slots": [
+        "morning",
+        "midday",
+        "evening"
+      ],
+      "prep_minutes": 10,
+      "no_cook": false,
+      "temp": "warm",
+      "queasy_safe": true,
+      "low_appetite_safe": true,
+      "protein_g": 24,
+      "fiber_g": 5,
+      "kcal": 290,
+      "cuisine": "mexican"
+    },
+    {
+      "id": "tofu-edamame-bowl",
+      "name": "Tofu & Edamame Quinoa Bowl",
+      "slots": [
+        "midday",
+        "evening"
+      ],
+      "prep_minutes": 8,
+      "no_cook": false,
+      "temp": "warm",
+      "queasy_safe": false,
+      "low_appetite_safe": true,
+      "protein_g": 28,
+      "fiber_g": 8,
+      "kcal": 288,
+      "cuisine": "asian"
+    },
+    {
+      "id": "banana-soy-shake",
+      "name": "Banana & Peanut Butter Soy Shake",
+      "slots": [
+        "morning",
+        "afternoon",
+        "late"
+      ],
+      "prep_minutes": 4,
+      "no_cook": true,
+      "temp": "cold",
+      "queasy_safe": true,
+      "low_appetite_safe": true,
+      "protein_g": 19,
+      "fiber_g": 4,
+      "kcal": 392,
+      "cuisine": "other"
+    },
+    {
+      "id": "cocoa-milk-shake",
+      "name": "High-Protein Chocolate Shake (No-Cook)",
+      "slots": [
+        "morning",
+        "afternoon",
+        "late"
+      ],
+      "prep_minutes": 4,
+      "no_cook": true,
+      "temp": "cold",
+      "queasy_safe": true,
+      "low_appetite_safe": true,
+      "protein_g": 19,
+      "fiber_g": 2,
+      "kcal": 213,
+      "cuisine": "american"
+    },
+    {
+      "id": "banana-hemp-oats",
+      "name": "High-Protein Banana & Hemp Yogurt Oats",
+      "slots": [
+        "morning",
+        "afternoon",
+        "late"
+      ],
+      "prep_minutes": 5,
+      "no_cook": true,
+      "temp": "cold",
+      "queasy_safe": true,
+      "low_appetite_safe": false,
+      "protein_g": 24,
+      "fiber_g": 4,
+      "kcal": 335,
+      "cuisine": "american"
+    },
+    {
+      "id": "lentil-carrot-cup",
+      "name": "Soft Lentil & Carrot Cup",
+      "slots": [
+        "morning",
+        "midday",
+        "evening",
+        "afternoon",
+        "late"
+      ],
+      "prep_minutes": 7,
+      "no_cook": false,
+      "temp": "warm",
+      "queasy_safe": true,
+      "low_appetite_safe": false,
+      "protein_g": 18,
+      "fiber_g": 17,
+      "kcal": 288,
+      "cuisine": "american"
+    },
+    {
+      "id": "white-bean-mash",
+      "name": "Creamy White Bean & Potato Bowl",
+      "slots": [
+        "morning",
+        "midday",
+        "evening",
+        "afternoon",
+        "late"
+      ],
+      "prep_minutes": 8,
+      "no_cook": false,
+      "temp": "warm",
+      "queasy_safe": true,
+      "low_appetite_safe": false,
+      "protein_g": 18,
+      "fiber_g": 12,
+      "kcal": 327,
+      "cuisine": "american"
+    },
+    {
+      "id": "pinto-corn-cup",
+      "name": "Pinto Bean & Corn Mash",
+      "slots": [
+        "morning",
+        "midday",
+        "evening",
+        "afternoon",
+        "late"
+      ],
+      "prep_minutes": 7,
+      "no_cook": false,
+      "temp": "warm",
+      "queasy_safe": true,
+      "low_appetite_safe": false,
+      "protein_g": 18,
+      "fiber_g": 18,
+      "kcal": 323,
+      "cuisine": "southern"
+    },
+    {
+      "id": "split-pea-mash",
+      "name": "Soft Split Pea & Millet Bowl",
+      "slots": [
+        "morning",
+        "midday",
+        "evening",
+        "afternoon",
+        "late"
+      ],
+      "prep_minutes": 7,
+      "no_cook": false,
+      "temp": "warm",
+      "queasy_safe": true,
+      "low_appetite_safe": false,
+      "protein_g": 18,
+      "fiber_g": 18,
+      "kcal": 297,
+      "cuisine": "other"
+    },
+    {
+      "id": "chickpea-hemp-mash",
+      "name": "Chickpea & Hemp Mash",
+      "slots": [
+        "morning",
+        "midday",
+        "evening",
+        "afternoon",
+        "late"
+      ],
+      "prep_minutes": 6,
+      "no_cook": true,
+      "temp": "room",
+      "queasy_safe": true,
+      "low_appetite_safe": false,
+      "protein_g": 17,
+      "fiber_g": 10,
+      "kcal": 365,
+      "cuisine": "mediterranean"
+    },
+    {
+      "id": "black-bean-quinoa",
+      "name": "Soft Black Bean & Quinoa Bowl",
+      "slots": [
+        "morning",
+        "midday",
+        "evening",
+        "afternoon",
+        "late"
+      ],
+      "prep_minutes": 7,
+      "no_cook": false,
+      "temp": "warm",
+      "queasy_safe": true,
+      "low_appetite_safe": false,
+      "protein_g": 17,
+      "fiber_g": 16,
+      "kcal": 282,
+      "cuisine": "tex-mex"
+    },
+    {
+      "id": "lentil-pea-soup",
+      "name": "High-Fiber Lentil & Pea Soup Cup",
+      "slots": [
+        "morning",
+        "midday",
+        "evening",
+        "afternoon",
+        "late"
+      ],
+      "prep_minutes": 8,
+      "no_cook": false,
+      "temp": "warm",
+      "queasy_safe": true,
+      "low_appetite_safe": false,
+      "protein_g": 15,
+      "fiber_g": 14,
+      "kcal": 248,
+      "cuisine": "other"
+    },
+    {
+      "id": "white-bean-parmesan",
+      "name": "White Beans & Parmesan",
+      "slots": [
+        "midday",
+        "evening"
+      ],
+      "prep_minutes": 8,
+      "no_cook": false,
+      "temp": "warm",
+      "queasy_safe": true,
+      "low_appetite_safe": true,
+      "protein_g": 18,
+      "fiber_g": 9,
+      "kcal": 256,
+      "cuisine": "italian"
+    },
+    {
+      "id": "white-bean-tomato",
+      "name": "White Beans in Tomato Sauce",
+      "slots": [
+        "midday",
+        "evening"
+      ],
+      "prep_minutes": 8,
+      "no_cook": false,
+      "temp": "warm",
+      "queasy_safe": false,
+      "low_appetite_safe": false,
+      "protein_g": 19,
+      "fiber_g": 13,
+      "kcal": 318,
+      "cuisine": "italian"
+    },
+    {
+      "id": "cottage-pepita-cup",
+      "name": "High-Protein Cottage Cheese, Pepita & Almond Bowl",
+      "slots": [
+        "morning",
+        "afternoon",
+        "late"
+      ],
+      "prep_minutes": 3,
+      "no_cook": true,
+      "temp": "cold",
+      "queasy_safe": false,
+      "low_appetite_safe": true,
+      "protein_g": 24,
+      "fiber_g": 2,
+      "kcal": 236,
+      "cuisine": "american"
+    },
+    {
+      "id": "blueberry-lemon-overnight-oats",
+      "name": "High-Protein Blueberry Chia Overnight Oats (No Powder)",
+      "slots": [
+        "morning",
+        "afternoon",
+        "late"
+      ],
+      "prep_minutes": 365,
+      "no_cook": true,
+      "temp": "cold",
+      "queasy_safe": true,
+      "low_appetite_safe": true,
+      "protein_g": 21,
+      "fiber_g": 7,
+      "kcal": 279,
+      "cuisine": "american"
+    },
+    {
+      "id": "pumpkin-soy-overnight-oats",
+      "name": "High-Protein Pumpkin Maple Overnight Oats (No Powder)",
+      "slots": [
+        "morning",
+        "afternoon",
+        "late"
+      ],
+      "prep_minutes": 365,
+      "no_cook": true,
+      "temp": "cold",
+      "queasy_safe": true,
+      "low_appetite_safe": true,
+      "protein_g": 17,
+      "fiber_g": 6,
+      "kcal": 334,
+      "cuisine": "american"
+    },
+    {
+      "id": "pepper-feta-egg-muffins",
+      "name": "High-Protein Pepper & Feta Egg Muffins",
+      "slots": [
+        "morning",
+        "afternoon"
+      ],
+      "prep_minutes": 29,
+      "no_cook": false,
+      "temp": "warm",
+      "queasy_safe": false,
+      "low_appetite_safe": true,
+      "protein_g": 24,
+      "fiber_g": 1,
+      "kcal": 274,
+      "cuisine": "mediterranean"
+    },
+    {
+      "id": "yogurt-oat-waffles",
+      "name": "Greek Yogurt Oat Waffles",
+      "slots": [
+        "morning",
+        "afternoon"
+      ],
+      "prep_minutes": 20,
+      "no_cook": false,
+      "temp": "warm",
+      "queasy_safe": false,
+      "low_appetite_safe": true,
+      "protein_g": 19,
+      "fiber_g": 4,
+      "kcal": 275,
+      "cuisine": "american"
+    },
+    {
+      "id": "apple-hemp-rice-porridge",
+      "name": "Apple Hemp Rice Porridge",
+      "slots": [
+        "morning",
+        "afternoon",
+        "late"
+      ],
+      "prep_minutes": 8,
+      "no_cook": false,
+      "temp": "warm",
+      "queasy_safe": true,
+      "low_appetite_safe": true,
+      "protein_g": 17,
+      "fiber_g": 4,
+      "kcal": 460,
+      "cuisine": "other"
+    },
+    {
+      "id": "pumpkin-white-bean-breakfast",
+      "name": "Maple Pumpkin & White Bean Breakfast Mash",
+      "slots": [
+        "morning",
+        "afternoon",
+        "late"
+      ],
+      "prep_minutes": 5,
+      "no_cook": true,
+      "temp": "cold",
+      "queasy_safe": true,
+      "low_appetite_safe": true,
+      "protein_g": 20,
+      "fiber_g": 12,
+      "kcal": 332,
+      "cuisine": "american"
+    },
+    {
+      "id": "spinach-chickpea-pancake",
+      "name": "Spinach Chickpea Breakfast Pancake",
+      "slots": [
+        "morning",
+        "afternoon",
+        "midday"
+      ],
+      "prep_minutes": 16,
+      "no_cook": false,
+      "temp": "warm",
+      "queasy_safe": true,
+      "low_appetite_safe": true,
+      "protein_g": 17,
+      "fiber_g": 7,
+      "kcal": 335,
+      "cuisine": "mediterranean"
+    },
+    {
+      "id": "black-bean-breakfast-tostadas",
+      "name": "Black Bean Breakfast Tostadas",
+      "slots": [
+        "morning",
+        "midday"
+      ],
+      "prep_minutes": 12,
+      "no_cook": false,
+      "temp": "warm",
+      "queasy_safe": false,
+      "low_appetite_safe": true,
+      "protein_g": 20,
+      "fiber_g": 19,
+      "kcal": 470,
+      "cuisine": "mexican"
+    },
+    {
+      "id": "peach-kefir-breakfast",
+      "name": "Peach Kefir Breakfast Blend",
+      "slots": [
+        "morning",
+        "afternoon",
+        "late"
+      ],
+      "prep_minutes": 4,
+      "no_cook": true,
+      "temp": "cold",
+      "queasy_safe": true,
+      "low_appetite_safe": true,
+      "protein_g": 21,
+      "fiber_g": 3,
+      "kcal": 216,
+      "cuisine": "american"
+    },
+    {
+      "id": "chicken-sweet-potato-hash",
+      "name": "Chicken & Sweet Potato Breakfast Hash",
+      "slots": [
+        "morning",
+        "midday"
+      ],
+      "prep_minutes": 15,
+      "no_cook": false,
+      "temp": "warm",
+      "queasy_safe": false,
+      "low_appetite_safe": true,
+      "protein_g": 22,
+      "fiber_g": 4,
+      "kcal": 242,
+      "cuisine": "southern"
+    },
+    {
+      "id": "salmon-egg-scramble",
+      "name": "Salmon & Scallion Scramble",
+      "slots": [
+        "morning",
+        "midday"
+      ],
+      "prep_minutes": 9,
+      "no_cook": false,
+      "temp": "warm",
+      "queasy_safe": false,
+      "low_appetite_safe": true,
+      "protein_g": 27,
+      "fiber_g": 0,
+      "kcal": 267,
+      "cuisine": "american"
+    },
+    {
+      "id": "pineapple-ginger-tofu-blend",
+      "name": "Pineapple Ginger Tofu Blend",
+      "slots": [
+        "morning",
+        "afternoon",
+        "late"
+      ],
+      "prep_minutes": 5,
+      "no_cook": true,
+      "temp": "cold",
+      "queasy_safe": true,
+      "low_appetite_safe": true,
+      "protein_g": 19,
+      "fiber_g": 3,
+      "kcal": 211,
+      "cuisine": "asian"
+    },
+    {
+      "id": "maple-chia-pudding",
+      "name": "High-Protein Maple Chia Pudding",
+      "slots": [
+        "morning",
+        "afternoon",
+        "late"
+      ],
+      "prep_minutes": 245,
+      "no_cook": true,
+      "temp": "cold",
+      "queasy_safe": true,
+      "low_appetite_safe": true,
+      "protein_g": 19,
+      "fiber_g": 8,
+      "kcal": 244,
+      "cuisine": "american"
+    },
+    {
+      "id": "cocoa-yogurt-mousse",
+      "name": "High-Protein Chocolate Greek Yogurt Pudding",
+      "slots": [
+        "afternoon",
+        "late"
+      ],
+      "prep_minutes": 10,
+      "no_cook": true,
+      "temp": "cold",
+      "queasy_safe": false,
+      "low_appetite_safe": true,
+      "protein_g": 19,
+      "fiber_g": 2,
+      "kcal": 154,
+      "cuisine": "american"
+    },
+    {
+      "id": "banana-ultrafiltered-nice-cream",
+      "name": "Banana Nice Cream with Ultrafiltered Milk",
+      "slots": [
+        "afternoon",
+        "late"
+      ],
+      "prep_minutes": 5,
+      "no_cook": true,
+      "temp": "cold",
+      "queasy_safe": true,
+      "low_appetite_safe": true,
+      "protein_g": 17,
+      "fiber_g": 3,
+      "kcal": 209,
+      "cuisine": "american"
+    },
+    {
+      "id": "strawberry-cheesecake-cup",
+      "name": "High-Protein Strawberry Cottage Cheese Cheesecake Cup",
+      "slots": [
+        "morning",
+        "afternoon",
+        "late"
+      ],
+      "prep_minutes": 5,
+      "no_cook": true,
+      "temp": "cold",
+      "queasy_safe": true,
+      "low_appetite_safe": true,
+      "protein_g": 20,
+      "fiber_g": 2,
+      "kcal": 181,
+      "cuisine": "american"
+    },
+    {
+      "id": "chocolate-peanut-shake",
+      "name": "Chocolate Peanut Shake",
+      "slots": [
+        "morning",
+        "afternoon",
+        "late"
+      ],
+      "prep_minutes": 5,
+      "no_cook": true,
+      "temp": "cold",
+      "queasy_safe": false,
+      "low_appetite_safe": true,
+      "protein_g": 22,
+      "fiber_g": 3,
+      "kcal": 260,
+      "cuisine": "american"
+    },
+    {
+      "id": "hummus-hemp-snack-plate",
+      "name": "Hummus, Hemp & Cucumber Snack Plate",
+      "slots": [
+        "midday",
+        "afternoon",
+        "late"
+      ],
+      "prep_minutes": 5,
+      "no_cook": true,
+      "temp": "cold",
+      "queasy_safe": false,
+      "low_appetite_safe": true,
+      "protein_g": 16,
+      "fiber_g": 7,
+      "kcal": 426,
+      "cuisine": "mediterranean"
+    },
+    {
+      "id": "white-bean-dill-dip",
+      "name": "Creamy Dill & White Bean Dip",
+      "slots": [
+        "midday",
+        "afternoon",
+        "late"
+      ],
+      "prep_minutes": 7,
+      "no_cook": true,
+      "temp": "cold",
+      "queasy_safe": true,
+      "low_appetite_safe": true,
+      "protein_g": 21,
+      "fiber_g": 11,
+      "kcal": 406,
+      "cuisine": "mediterranean"
+    },
+    {
+      "id": "pineapple-cottage-cup",
+      "name": "Pineapple Cottage Cheese Cup",
+      "slots": [
+        "morning",
+        "afternoon",
+        "late"
+      ],
+      "prep_minutes": 5,
+      "no_cook": true,
+      "temp": "cold",
+      "queasy_safe": true,
+      "low_appetite_safe": true,
+      "protein_g": 21,
+      "fiber_g": 2,
+      "kcal": 197,
+      "cuisine": "american"
+    },
+    {
+      "id": "cheddar-apple-turkey-plate",
+      "name": "Apple, Turkey & Cheddar Plate",
+      "slots": [
+        "midday",
+        "afternoon",
+        "late"
+      ],
+      "prep_minutes": 5,
+      "no_cook": true,
+      "temp": "cold",
+      "queasy_safe": false,
+      "low_appetite_safe": true,
+      "protein_g": 19,
+      "fiber_g": 2,
+      "kcal": 207,
+      "cuisine": "american"
+    },
+    {
+      "id": "black-bean-pepita-dip",
+      "name": "Black Bean Pepita Dip",
+      "slots": [
+        "midday",
+        "afternoon",
+        "late"
+      ],
+      "prep_minutes": 7,
+      "no_cook": true,
+      "temp": "room",
+      "queasy_safe": true,
+      "low_appetite_safe": true,
+      "protein_g": 20,
+      "fiber_g": 15,
+      "kcal": 406,
+      "cuisine": "mexican"
+    },
+    {
+      "id": "apple-peanut-hemp-bites",
+      "name": "Apple, Peanut Butter & Hemp Bites",
+      "slots": [
+        "morning",
+        "afternoon",
+        "late"
+      ],
+      "prep_minutes": 5,
+      "no_cook": true,
+      "temp": "room",
+      "queasy_safe": false,
+      "low_appetite_safe": true,
+      "protein_g": 16,
+      "fiber_g": 5,
+      "kcal": 409,
+      "cuisine": "american"
+    },
+    {
+      "id": "smoked-paprika-chicken-dip",
+      "name": "Paprika Chicken & White Bean Dip",
+      "slots": [
+        "midday",
+        "afternoon",
+        "late"
+      ],
+      "prep_minutes": 7,
+      "no_cook": true,
+      "temp": "cold",
+      "queasy_safe": false,
+      "low_appetite_safe": true,
+      "protein_g": 23,
+      "fiber_g": 7,
+      "kcal": 280,
+      "cuisine": "southern"
+    },
+    {
+      "id": "mango-soy-lassi",
+      "name": "Mango Soy Lassi",
+      "slots": [
+        "morning",
+        "afternoon",
+        "late"
+      ],
+      "prep_minutes": 5,
+      "no_cook": true,
+      "temp": "cold",
+      "queasy_safe": true,
+      "low_appetite_safe": true,
+      "protein_g": 20,
+      "fiber_g": 3,
+      "kcal": 237,
+      "cuisine": "asian"
+    },
+    {
+      "id": "banana-pepita-shake",
+      "name": "Banana Pepita Shake",
+      "slots": [
+        "morning",
+        "afternoon",
+        "late"
+      ],
+      "prep_minutes": 5,
+      "no_cook": true,
+      "temp": "cold",
+      "queasy_safe": true,
+      "low_appetite_safe": true,
+      "protein_g": 17,
+      "fiber_g": 4,
+      "kcal": 373,
+      "cuisine": "other"
+    },
+    {
+      "id": "ricotta-pumpkin-whip",
+      "name": "Pumpkin Ricotta Whip",
+      "slots": [
+        "morning",
+        "afternoon",
+        "late"
+      ],
+      "prep_minutes": 5,
+      "no_cook": true,
+      "temp": "cold",
+      "queasy_safe": true,
+      "low_appetite_safe": true,
+      "protein_g": 18,
+      "fiber_g": 2,
+      "kcal": 248,
+      "cuisine": "american"
+    },
+    {
+      "id": "chicken-pickle-rice-stack",
+      "name": "Dill Pickle Chicken Rice Cakes",
+      "slots": [
+        "midday",
+        "afternoon"
+      ],
+      "prep_minutes": 5,
+      "no_cook": true,
+      "temp": "cold",
+      "queasy_safe": false,
+      "low_appetite_safe": true,
+      "protein_g": 23,
+      "fiber_g": 1,
+      "kcal": 224,
+      "cuisine": "american"
+    },
+    {
+      "id": "white-bean-feta-salad",
+      "name": "White Bean, Cucumber & Feta Salad",
+      "slots": [
+        "midday",
+        "afternoon"
+      ],
+      "prep_minutes": 8,
+      "no_cook": true,
+      "temp": "cold",
+      "queasy_safe": false,
+      "low_appetite_safe": true,
+      "protein_g": 18,
+      "fiber_g": 9,
+      "kcal": 316,
+      "cuisine": "mediterranean"
+    },
+    {
+      "id": "tuna-white-bean-parsley",
+      "name": "No-Cook Tuna & White Bean Protein Bowl",
+      "slots": [
+        "midday",
+        "afternoon"
+      ],
+      "prep_minutes": 6,
+      "no_cook": true,
+      "temp": "cold",
+      "queasy_safe": false,
+      "low_appetite_safe": true,
+      "protein_g": 23,
+      "fiber_g": 6,
+      "kcal": 235,
+      "cuisine": "italian"
+    },
+    {
+      "id": "chickpea-hummus-lettuce-cups",
+      "name": "Chickpea & Hummus Lettuce Cups",
+      "slots": [
+        "midday",
+        "afternoon"
+      ],
+      "prep_minutes": 8,
+      "no_cook": true,
+      "temp": "cold",
+      "queasy_safe": false,
+      "low_appetite_safe": true,
+      "protein_g": 17,
+      "fiber_g": 12,
+      "kcal": 358,
+      "cuisine": "mediterranean"
+    },
+    {
+      "id": "black-bean-corn-avocado-salad",
+      "name": "Black Bean, Corn & Avocado Salad",
+      "slots": [
+        "midday",
+        "afternoon"
+      ],
+      "prep_minutes": 7,
+      "no_cook": true,
+      "temp": "cold",
+      "queasy_safe": false,
+      "low_appetite_safe": true,
+      "protein_g": 18,
+      "fiber_g": 18,
+      "kcal": 342,
+      "cuisine": "tex-mex"
+    },
+    {
+      "id": "tuna-dill-pickle-wrap",
+      "name": "Tuna Dill Pickle Mini Wrap",
+      "slots": [
+        "midday",
+        "afternoon"
+      ],
+      "prep_minutes": 6,
+      "no_cook": true,
+      "temp": "cold",
+      "queasy_safe": false,
+      "low_appetite_safe": true,
+      "protein_g": 28,
+      "fiber_g": 2,
+      "kcal": 229,
+      "cuisine": "american"
+    },
+    {
+      "id": "beet-lentil-feta-cup",
+      "name": "Beet, Lentil & Feta Salad",
+      "slots": [
+        "midday",
+        "afternoon"
+      ],
+      "prep_minutes": 8,
+      "no_cook": true,
+      "temp": "cold",
+      "queasy_safe": false,
+      "low_appetite_safe": true,
+      "protein_g": 17,
+      "fiber_g": 11,
+      "kcal": 296,
+      "cuisine": "mediterranean"
+    },
+    {
+      "id": "pinto-cumin-press",
+      "name": "Pinto & Cumin Tortilla Fold",
+      "slots": [
+        "midday",
+        "evening",
+        "afternoon"
+      ],
+      "prep_minutes": 9,
+      "no_cook": false,
+      "temp": "warm",
+      "queasy_safe": true,
+      "low_appetite_safe": true,
+      "protein_g": 20,
+      "fiber_g": 18,
+      "kcal": 443,
+      "cuisine": "tex-mex"
+    },
+    {
+      "id": "rotisserie-chicken-caprese-cup",
+      "name": "No-Cook Rotisserie Chicken Caprese Bowl",
+      "slots": [
+        "midday",
+        "afternoon"
+      ],
+      "prep_minutes": 6,
+      "no_cook": true,
+      "temp": "cold",
+      "queasy_safe": false,
+      "low_appetite_safe": true,
+      "protein_g": 27,
+      "fiber_g": 1,
+      "kcal": 241,
+      "cuisine": "italian"
+    },
+    {
+      "id": "ginger-lime-shrimp-lettuce",
+      "name": "Ginger Lime Shrimp Lettuce Cups",
+      "slots": [
+        "midday",
+        "afternoon"
+      ],
+      "prep_minutes": 8,
+      "no_cook": true,
+      "temp": "cold",
+      "queasy_safe": false,
+      "low_appetite_safe": true,
+      "protein_g": 20,
+      "fiber_g": 1,
+      "kcal": 162,
+      "cuisine": "asian"
+    },
+    {
+      "id": "chicken-pinto-stuffed-potato",
+      "name": "Chicken & Pinto Stuffed Potato",
+      "slots": [
+        "midday",
+        "evening"
+      ],
+      "prep_minutes": 12,
+      "no_cook": false,
+      "temp": "warm",
+      "queasy_safe": false,
+      "low_appetite_safe": true,
+      "protein_g": 26,
+      "fiber_g": 7,
+      "kcal": 280,
+      "cuisine": "southern"
+    },
+    {
+      "id": "kidney-bean-paprika-smash",
+      "name": "Kidney Bean & Paprika Rice Cakes",
+      "slots": [
+        "midday",
+        "afternoon",
+        "late"
+      ],
+      "prep_minutes": 5,
+      "no_cook": true,
+      "temp": "room",
+      "queasy_safe": true,
+      "low_appetite_safe": true,
+      "protein_g": 19,
+      "fiber_g": 13,
+      "kcal": 380,
+      "cuisine": "other"
+    },
+    {
+      "id": "tofu-cucumber-quinoa-salad",
+      "name": "Tofu, Cucumber & Quinoa Salad",
+      "slots": [
+        "midday",
+        "afternoon"
+      ],
+      "prep_minutes": 8,
+      "no_cook": true,
+      "temp": "cold",
+      "queasy_safe": false,
+      "low_appetite_safe": true,
+      "protein_g": 21,
+      "fiber_g": 4,
+      "kcal": 262,
+      "cuisine": "asian"
+    },
+    {
+      "id": "chicken-tortilla-soup",
+      "name": "Small Chicken Tortilla Soup",
+      "slots": [
+        "midday",
+        "evening"
+      ],
+      "prep_minutes": 16,
+      "no_cook": false,
+      "temp": "warm",
+      "queasy_safe": false,
+      "low_appetite_safe": true,
+      "protein_g": 26,
+      "fiber_g": 3,
+      "kcal": 251,
+      "cuisine": "mexican"
+    },
+    {
+      "id": "kidney-bean-minestrone",
+      "name": "Kidney Bean Minestrone Cup",
+      "slots": [
+        "midday",
+        "evening"
+      ],
+      "prep_minutes": 21,
+      "no_cook": false,
+      "temp": "warm",
+      "queasy_safe": false,
+      "low_appetite_safe": true,
+      "protein_g": 17,
+      "fiber_g": 15,
+      "kcal": 354,
+      "cuisine": "italian"
+    },
+    {
+      "id": "tofu-miso-soup",
+      "name": "Tofu & Spinach Miso Soup",
+      "slots": [
+        "midday",
+        "evening",
+        "afternoon"
+      ],
+      "prep_minutes": 10,
+      "no_cook": false,
+      "temp": "warm",
+      "queasy_safe": true,
+      "low_appetite_safe": true,
+      "protein_g": 19,
+      "fiber_g": 4,
+      "kcal": 176,
+      "cuisine": "asian"
+    },
+    {
+      "id": "butternut-lentil-soup",
+      "name": "Butternut & Lentil Soup",
+      "slots": [
+        "midday",
+        "evening",
+        "afternoon"
+      ],
+      "prep_minutes": 13,
+      "no_cook": false,
+      "temp": "warm",
+      "queasy_safe": true,
+      "low_appetite_safe": true,
+      "protein_g": 18,
+      "fiber_g": 16,
+      "kcal": 312,
+      "cuisine": "other"
+    },
+    {
+      "id": "summer-white-bean-basil-soup",
+      "name": "White Bean & Basil Soup",
+      "slots": [
+        "midday",
+        "evening",
+        "afternoon"
+      ],
+      "prep_minutes": 12,
+      "no_cook": false,
+      "temp": "warm",
+      "queasy_safe": true,
+      "low_appetite_safe": true,
+      "protein_g": 19,
+      "fiber_g": 11,
+      "kcal": 326,
+      "cuisine": "italian"
+    },
+    {
+      "id": "pinto-sweet-corn-chowder",
+      "name": "Pinto & Sweet Corn Chowder",
+      "slots": [
+        "midday",
+        "evening"
+      ],
+      "prep_minutes": 12,
+      "no_cook": false,
+      "temp": "warm",
+      "queasy_safe": true,
+      "low_appetite_safe": true,
+      "protein_g": 18,
+      "fiber_g": 16,
+      "kcal": 359,
+      "cuisine": "southern"
+    },
+    {
+      "id": "lemon-chicken-orzo-cup",
+      "name": "Lemon Chicken & Orzo Soup",
+      "slots": [
+        "midday",
+        "evening"
+      ],
+      "prep_minutes": 13,
+      "no_cook": false,
+      "temp": "warm",
+      "queasy_safe": false,
+      "low_appetite_safe": true,
+      "protein_g": 27,
+      "fiber_g": 1,
+      "kcal": 221,
+      "cuisine": "mediterranean"
+    },
+    {
+      "id": "lentil-tomato-cumin-soup",
+      "name": "Tomato Cumin Lentil Soup",
+      "slots": [
+        "midday",
+        "evening"
+      ],
+      "prep_minutes": 18,
+      "no_cook": false,
+      "temp": "warm",
+      "queasy_safe": false,
+      "low_appetite_safe": true,
+      "protein_g": 17,
+      "fiber_g": 15,
+      "kcal": 282,
+      "cuisine": "mediterranean"
+    },
+    {
+      "id": "sheet-pan-paprika-chicken",
+      "name": "Sheet-Pan Paprika Chicken & Peppers",
+      "slots": [
+        "evening"
+      ],
+      "prep_minutes": 34,
+      "no_cook": false,
+      "temp": "warm",
+      "queasy_safe": false,
+      "low_appetite_safe": true,
+      "protein_g": 25,
+      "fiber_g": 3,
+      "kcal": 228,
+      "cuisine": "mexican"
+    },
+    {
+      "id": "sheet-pan-lemon-salmon",
+      "name": "Sheet-Pan Salmon & Broccoli",
+      "slots": [
+        "evening"
+      ],
+      "prep_minutes": 30,
+      "no_cook": false,
+      "temp": "warm",
+      "queasy_safe": false,
+      "low_appetite_safe": true,
+      "protein_g": 26,
+      "fiber_g": 3,
+      "kcal": 324,
+      "cuisine": "mediterranean"
+    },
+    {
+      "id": "turkey-black-bean-chili",
+      "name": "One-Pot Turkey & Black Bean Chili",
+      "slots": [
+        "evening"
+      ],
+      "prep_minutes": 27,
+      "no_cook": false,
+      "temp": "warm",
+      "queasy_safe": false,
+      "low_appetite_safe": true,
+      "protein_g": 26,
+      "fiber_g": 11,
+      "kcal": 346,
+      "cuisine": "tex-mex"
+    },
+    {
+      "id": "turkey-corn-skillet",
+      "name": "Turkey, Corn & Pepper Skillet",
+      "slots": [
+        "evening"
+      ],
+      "prep_minutes": 20,
+      "no_cook": false,
+      "temp": "warm",
+      "queasy_safe": false,
+      "low_appetite_safe": true,
+      "protein_g": 23,
+      "fiber_g": 2,
+      "kcal": 261,
+      "cuisine": "tex-mex"
+    },
+    {
+      "id": "ginger-turkey-rice-skillet",
+      "name": "Ginger Turkey & Rice Skillet",
+      "slots": [
+        "evening"
+      ],
+      "prep_minutes": 20,
+      "no_cook": false,
+      "temp": "warm",
+      "queasy_safe": false,
+      "low_appetite_safe": true,
+      "protein_g": 25,
+      "fiber_g": 2,
+      "kcal": 351,
+      "cuisine": "asian"
+    },
+    {
+      "id": "sheet-pan-chicken-sweet-potato",
+      "name": "Sheet-Pan Chicken & Sweet Potato",
+      "slots": [
+        "evening"
+      ],
+      "prep_minutes": 40,
+      "no_cook": false,
+      "temp": "warm",
+      "queasy_safe": false,
+      "low_appetite_safe": true,
+      "protein_g": 25,
+      "fiber_g": 4,
+      "kcal": 279,
+      "cuisine": "southern"
+    },
+    {
+      "id": "tomato-basil-cod-skillet",
+      "name": "Tomato Basil Cod Skillet",
+      "slots": [
+        "evening"
+      ],
+      "prep_minutes": 21,
+      "no_cook": false,
+      "temp": "warm",
+      "queasy_safe": false,
+      "low_appetite_safe": true,
+      "protein_g": 23,
+      "fiber_g": 3,
+      "kcal": 188,
+      "cuisine": "italian"
+    },
+    {
+      "id": "mustard-pork-green-beans",
+      "name": "Mustard Pork & Green Bean Skillet",
+      "slots": [
+        "evening"
+      ],
+      "prep_minutes": 22,
+      "no_cook": false,
+      "temp": "warm",
+      "queasy_safe": false,
+      "low_appetite_safe": true,
+      "protein_g": 25,
+      "fiber_g": 2,
+      "kcal": 191,
+      "cuisine": "southern"
+    },
+    {
+      "id": "turkey-meatball-tomato-bake",
+      "name": "Turkey Meatballs in Tomato Sauce",
+      "slots": [
+        "evening"
+      ],
+      "prep_minutes": 33,
+      "no_cook": false,
+      "temp": "warm",
+      "queasy_safe": false,
+      "low_appetite_safe": true,
+      "protein_g": 27,
+      "fiber_g": 4,
+      "kcal": 308,
+      "cuisine": "italian"
+    },
+    {
+      "id": "lemon-white-bean-skillet",
+      "name": "Lemon White Bean & Spinach Skillet",
+      "slots": [
+        "evening",
+        "midday",
+        "afternoon"
+      ],
+      "prep_minutes": 10,
+      "no_cook": false,
+      "temp": "warm",
+      "queasy_safe": true,
+      "low_appetite_safe": true,
+      "protein_g": 20,
+      "fiber_g": 11,
+      "kcal": 336,
+      "cuisine": "mediterranean"
+    },
+    {
+      "id": "lentil-cornmeal-bowl",
+      "name": "Creamy Polenta & Lentils",
+      "slots": [
+        "evening",
+        "midday",
+        "afternoon"
+      ],
+      "prep_minutes": 19,
+      "no_cook": false,
+      "temp": "warm",
+      "queasy_safe": true,
+      "low_appetite_safe": true,
+      "protein_g": 16,
+      "fiber_g": 14,
+      "kcal": 341,
+      "cuisine": "italian"
+    },
+    {
+      "id": "tex-mex-lentil-sweet-potato",
+      "name": "Lentil & Sweet Potato Chili Bowl",
+      "slots": [
+        "evening"
+      ],
+      "prep_minutes": 23,
+      "no_cook": false,
+      "temp": "warm",
+      "queasy_safe": false,
+      "low_appetite_safe": true,
+      "protein_g": 20,
+      "fiber_g": 18,
+      "kcal": 390,
+      "cuisine": "tex-mex"
+    },
+    {
+      "id": "ginger-chickpea-rice",
+      "name": "Ginger Chickpea & Rice Skillet",
+      "slots": [
+        "evening",
+        "midday",
+        "afternoon"
+      ],
+      "prep_minutes": 10,
+      "no_cook": false,
+      "temp": "warm",
+      "queasy_safe": true,
+      "low_appetite_safe": true,
+      "protein_g": 16,
+      "fiber_g": 10,
+      "kcal": 414,
+      "cuisine": "asian"
+    },
+    {
+      "id": "pinto-bean-cornmeal-skillet",
+      "name": "Pinto Bean & Pepper Cornmeal Bowl",
+      "slots": [
+        "evening"
+      ],
+      "prep_minutes": 20,
+      "no_cook": false,
+      "temp": "warm",
+      "queasy_safe": false,
+      "low_appetite_safe": true,
+      "protein_g": 18,
+      "fiber_g": 16,
+      "kcal": 407,
+      "cuisine": "southern"
+    },
+    {
+      "id": "white-bean-skillet-tomato-eggs",
+      "name": "Egg & White Bean Tomato Skillet",
+      "slots": [
+        "evening"
+      ],
+      "prep_minutes": 18,
+      "no_cook": false,
+      "temp": "warm",
+      "queasy_safe": false,
+      "low_appetite_safe": true,
+      "protein_g": 23,
+      "fiber_g": 8,
+      "kcal": 351,
+      "cuisine": "mediterranean"
+    },
+    {
+      "id": "miso-salmon-foil-packet",
+      "name": "Miso Salmon & Green Beans",
+      "slots": [
+        "evening"
+      ],
+      "prep_minutes": 26,
+      "no_cook": false,
+      "temp": "warm",
+      "queasy_safe": false,
+      "low_appetite_safe": true,
+      "protein_g": 25,
+      "fiber_g": 2,
+      "kcal": 289,
+      "cuisine": "asian"
+    },
+    {
+      "id": "cottage-cheese-pancakes",
+      "name": "High-Protein Cottage Cheese Pancakes (Small Batch)",
+      "slots": [
+        "morning",
+        "afternoon"
+      ],
+      "prep_minutes": 14,
+      "no_cook": false,
+      "temp": "warm",
+      "queasy_safe": true,
+      "low_appetite_safe": true,
+      "protein_g": 24,
+      "fiber_g": 3,
+      "kcal": 280,
+      "cuisine": "american"
+    },
+    {
+      "id": "proffee-iced-coffee-shake",
+      "name": "High-Protein Iced Coffee Shake (No Powder)",
+      "slots": [
+        "morning",
+        "afternoon"
+      ],
+      "prep_minutes": 4,
+      "no_cook": true,
+      "temp": "cold",
+      "queasy_safe": false,
+      "low_appetite_safe": true,
+      "protein_g": 23,
+      "fiber_g": 0,
+      "kcal": 185,
+      "cuisine": "american"
+    },
+    {
+      "id": "chocolate-cottage-pudding",
+      "name": "Chocolate Cottage Cheese Protein Pudding",
+      "slots": [
+        "afternoon",
+        "late",
+        "morning"
+      ],
+      "prep_minutes": 5,
+      "no_cook": true,
+      "temp": "cold",
+      "queasy_safe": true,
+      "low_appetite_safe": true,
+      "protein_g": 24,
+      "fiber_g": 4,
+      "kcal": 184,
+      "cuisine": "american"
+    },
+    {
+      "id": "everything-bagel-cottage-bowl",
+      "name": "Savory Everything Bagel Cottage Cheese Bowl",
+      "slots": [
+        "morning",
+        "midday",
+        "afternoon"
+      ],
+      "prep_minutes": 5,
+      "no_cook": true,
+      "temp": "cold",
+      "queasy_safe": false,
+      "low_appetite_safe": true,
+      "protein_g": 24,
+      "fiber_g": 2,
+      "kcal": 187,
+      "cuisine": "american"
+    },
+    {
+      "id": "smoked-salmon-cottage-rice-cakes",
+      "name": "Smoked Salmon & Cottage Cheese Rice Cakes",
+      "slots": [
+        "midday",
+        "afternoon"
+      ],
+      "prep_minutes": 5,
+      "no_cook": true,
+      "temp": "cold",
+      "queasy_safe": false,
+      "low_appetite_safe": true,
+      "protein_g": 26,
+      "fiber_g": 1,
+      "kcal": 225,
+      "cuisine": "american"
+    },
+    {
+      "id": "pb-yogurt-dip-apples",
+      "name": "Peanut Butter Greek Yogurt Dip with Apple Slices",
+      "slots": [
+        "afternoon",
+        "late",
+        "morning"
+      ],
+      "prep_minutes": 4,
+      "no_cook": true,
+      "temp": "cold",
+      "queasy_safe": true,
+      "low_appetite_safe": true,
+      "protein_g": 21,
+      "fiber_g": 4,
+      "kcal": 255,
+      "cuisine": "american"
+    },
+    {
+      "id": "turkey-egg-white-breakfast-sandwich",
+      "name": "Mini Turkey & Egg White Breakfast Sandwich",
+      "slots": [
+        "morning",
+        "midday"
+      ],
+      "prep_minutes": 10,
+      "no_cook": false,
+      "temp": "warm",
+      "queasy_safe": true,
+      "low_appetite_safe": true,
+      "protein_g": 25,
+      "fiber_g": 2,
+      "kcal": 284,
+      "cuisine": "american"
+    },
+    {
+      "id": "ginger-chicken-broth-mug",
+      "name": "Gentle Ginger Chicken Broth Sipping Mug",
+      "slots": [
+        "morning",
+        "midday",
+        "afternoon",
+        "late"
+      ],
+      "prep_minutes": 6,
+      "no_cook": false,
+      "temp": "warm",
+      "queasy_safe": true,
+      "low_appetite_safe": true,
+      "protein_g": 18,
+      "fiber_g": 0,
+      "kcal": 104,
+      "cuisine": "american"
+    },
+    {
+      "id": "lemon-ginger-egg-drop-soup",
+      "name": "Lemon-Ginger Egg Drop Soup Cup",
+      "slots": [
+        "midday",
+        "afternoon",
+        "evening",
+        "late"
+      ],
+      "prep_minutes": 8,
+      "no_cook": false,
+      "temp": "warm",
+      "queasy_safe": true,
+      "low_appetite_safe": true,
+      "protein_g": 18,
+      "fiber_g": 0,
+      "kcal": 146,
+      "cuisine": "asian"
+    },
+    {
+      "id": "beef-zucchini-skillet",
+      "name": "Lean Ground Beef & Zucchini Skillet (Two-Plate)",
+      "slots": [
+        "evening",
+        "midday"
+      ],
+      "prep_minutes": 18,
+      "no_cook": false,
+      "temp": "warm",
+      "queasy_safe": false,
+      "low_appetite_safe": true,
+      "protein_g": 27,
+      "fiber_g": 4,
+      "kcal": 262,
+      "cuisine": "american"
+    },
+    {
+      "id": "beef-taco-bowl",
+      "name": "Lean Beef Taco Bowl (One Kitchen, Two Plates)",
+      "slots": [
+        "evening",
+        "midday"
+      ],
+      "prep_minutes": 16,
+      "no_cook": false,
+      "temp": "warm",
+      "queasy_safe": false,
+      "low_appetite_safe": true,
+      "protein_g": 28,
+      "fiber_g": 9,
+      "kcal": 306,
+      "cuisine": "tex-mex"
+    },
+    {
+      "id": "beef-sweet-potato-hash",
+      "name": "Ground Beef & Sweet Potato Mini Hash",
+      "slots": [
+        "morning",
+        "midday",
+        "evening"
+      ],
+      "prep_minutes": 22,
+      "no_cook": false,
+      "temp": "warm",
+      "queasy_safe": false,
+      "low_appetite_safe": true,
+      "protein_g": 26,
+      "fiber_g": 5,
+      "kcal": 302,
+      "cuisine": "american"
+    },
+    {
+      "id": "greek-chicken-meatballs-tzatziki",
+      "name": "Mini Greek Chicken Meatballs with Tzatziki",
+      "slots": [
+        "midday",
+        "evening",
+        "afternoon"
+      ],
+      "prep_minutes": 25,
+      "no_cook": false,
+      "temp": "warm",
+      "queasy_safe": false,
+      "low_appetite_safe": true,
+      "protein_g": 28,
+      "fiber_g": 2,
+      "kcal": 272,
+      "cuisine": "mediterranean"
+    },
+    {
+      "id": "air-fryer-tofu-edamame-bowl",
+      "name": "Crispy Air-Fryer Tofu & Edamame Mini Bowl",
+      "slots": [
+        "midday",
+        "evening"
+      ],
+      "prep_minutes": 18,
+      "no_cook": false,
+      "temp": "warm",
+      "queasy_safe": false,
+      "low_appetite_safe": true,
+      "protein_g": 28,
+      "fiber_g": 7,
+      "kcal": 332,
+      "cuisine": "asian"
+    },
+    {
+      "id": "tuscan-white-bean-chicken-soup",
+      "name": "Creamy Tuscan White Bean & Chicken Soup",
+      "slots": [
+        "evening",
+        "midday"
+      ],
+      "prep_minutes": 18,
+      "no_cook": false,
+      "temp": "warm",
+      "queasy_safe": false,
+      "low_appetite_safe": true,
+      "protein_g": 28,
+      "fiber_g": 9,
+      "kcal": 288,
+      "cuisine": "italian"
+    },
+    {
+      "id": "rotisserie-chicken-salad-cups",
+      "name": "5-Minute Rotisserie Chicken Salad Lettuce Cups",
+      "slots": [
+        "midday",
+        "afternoon"
+      ],
+      "prep_minutes": 5,
+      "no_cook": true,
+      "temp": "cold",
+      "queasy_safe": true,
+      "low_appetite_safe": true,
+      "protein_g": 25,
+      "fiber_g": 1,
+      "kcal": 138,
+      "cuisine": "american"
+    },
+    {
+      "id": "hot-honey-beef-sweet-potato-bowl",
+      "name": "Hot Honey Beef & Cottage Cheese Sweet Potato Mini Bowl",
+      "slots": [
+        "evening",
+        "midday"
+      ],
+      "prep_minutes": 22,
+      "no_cook": false,
+      "temp": "warm",
+      "queasy_safe": false,
+      "low_appetite_safe": true,
+      "protein_g": 26,
+      "fiber_g": 5,
+      "kcal": 322,
+      "cuisine": "american"
+    },
+    {
+      "id": "mini-turkey-cheeseburger-sliders",
+      "name": "Mini Turkey Cheeseburger Sliders",
+      "slots": [
+        "evening",
+        "midday"
+      ],
+      "prep_minutes": 15,
+      "no_cook": false,
+      "temp": "warm",
+      "queasy_safe": false,
+      "low_appetite_safe": true,
+      "protein_g": 28,
+      "fiber_g": 5,
+      "kcal": 366,
+      "cuisine": "american"
+    },
+    {
+      "id": "air-fryer-chicken-tenders-snack-plate",
+      "name": "Air-Fryer Chicken Tenders Snack Plate",
+      "slots": [
+        "midday",
+        "afternoon",
+        "evening"
+      ],
+      "prep_minutes": 18,
+      "no_cook": false,
+      "temp": "warm",
+      "queasy_safe": true,
+      "low_appetite_safe": true,
+      "protein_g": 27,
+      "fiber_g": 3,
+      "kcal": 215,
+      "cuisine": "american"
+    },
+    {
+      "id": "high-protein-mac-cheese-cup",
+      "name": "High-Protein Mac & Cheese Cup",
+      "slots": [
+        "midday",
+        "evening",
+        "afternoon"
+      ],
+      "prep_minutes": 15,
+      "no_cook": false,
+      "temp": "warm",
+      "queasy_safe": true,
+      "low_appetite_safe": true,
+      "protein_g": 29,
+      "fiber_g": 6,
+      "kcal": 386,
+      "cuisine": "american"
+    },
+    {
+      "id": "turkey-meatloaf-muffins",
+      "name": "Turkey Meatloaf Muffins",
+      "slots": [
+        "evening",
+        "midday"
+      ],
+      "prep_minutes": 28,
+      "no_cook": false,
+      "temp": "warm",
+      "queasy_safe": false,
+      "low_appetite_safe": true,
+      "protein_g": 26,
+      "fiber_g": 6,
+      "kcal": 283,
+      "cuisine": "american"
+    },
+    {
+      "id": "chicken-pot-pie-soup-cup",
+      "name": "Chicken Pot Pie Soup Cup",
+      "slots": [
+        "midday",
+        "evening",
+        "afternoon"
+      ],
+      "prep_minutes": 16,
+      "no_cook": false,
+      "temp": "warm",
+      "queasy_safe": true,
+      "low_appetite_safe": true,
+      "protein_g": 27,
+      "fiber_g": 6,
+      "kcal": 313,
+      "cuisine": "american"
+    },
+    {
+      "id": "bbq-pulled-chicken-mini-sandwich",
+      "name": "BBQ Pulled Chicken Mini Sandwich",
+      "slots": [
+        "midday",
+        "evening"
+      ],
+      "prep_minutes": 8,
+      "no_cook": false,
+      "temp": "warm",
+      "queasy_safe": false,
+      "low_appetite_safe": true,
+      "protein_g": 24,
+      "fiber_g": 4,
+      "kcal": 242,
+      "cuisine": "southern"
+    },
+    {
+      "id": "chicken-parmesan-mini-bake",
+      "name": "Chicken Parmesan Mini Bake",
+      "slots": [
+        "evening",
+        "midday"
+      ],
+      "prep_minutes": 22,
+      "no_cook": false,
+      "temp": "warm",
+      "queasy_safe": false,
+      "low_appetite_safe": true,
+      "protein_g": 28,
+      "fiber_g": 3,
+      "kcal": 269,
+      "cuisine": "italian"
+    },
+    {
+      "id": "turkey-baked-ziti-mini-cup",
+      "name": "Turkey Baked Ziti Mini Cup",
+      "slots": [
+        "evening",
+        "midday"
+      ],
+      "prep_minutes": 24,
+      "no_cook": false,
+      "temp": "warm",
+      "queasy_safe": false,
+      "low_appetite_safe": true,
+      "protein_g": 30,
+      "fiber_g": 6,
+      "kcal": 414,
+      "cuisine": "italian"
+    },
+    {
+      "id": "tuna-noodle-casserole-mini-cup",
+      "name": "Tuna Noodle Casserole Mini Cup",
+      "slots": [
+        "evening",
+        "midday"
+      ],
+      "prep_minutes": 18,
+      "no_cook": false,
+      "temp": "warm",
+      "queasy_safe": true,
+      "low_appetite_safe": true,
+      "protein_g": 30,
+      "fiber_g": 6,
+      "kcal": 347,
+      "cuisine": "american"
+    },
+    {
+      "id": "creamy-chicken-casserole-mini-bake",
+      "name": "Creamy Chicken Casserole Mini Bake",
+      "slots": [
+        "evening",
+        "midday"
+      ],
+      "prep_minutes": 18,
+      "no_cook": false,
+      "temp": "warm",
+      "queasy_safe": true,
+      "low_appetite_safe": true,
+      "protein_g": 25,
+      "fiber_g": 1,
+      "kcal": 208,
+      "cuisine": "american"
+    },
+    {
+      "id": "chicken-cheese-mini-quesadilla",
+      "name": "Chicken & Cheese Mini Quesadilla",
+      "slots": [
+        "midday",
+        "afternoon",
+        "evening"
+      ],
+      "prep_minutes": 8,
+      "no_cook": false,
+      "temp": "warm",
+      "queasy_safe": false,
+      "low_appetite_safe": true,
+      "protein_g": 28,
+      "fiber_g": 3,
+      "kcal": 302,
+      "cuisine": "tex-mex"
+    },
+    {
+      "id": "chicken-fajita-mini-skillet",
+      "name": "Chicken Fajita Mini Skillet",
+      "slots": [
+        "evening",
+        "midday"
+      ],
+      "prep_minutes": 18,
+      "no_cook": false,
+      "temp": "warm",
+      "queasy_safe": false,
+      "low_appetite_safe": true,
+      "protein_g": 26,
+      "fiber_g": 5,
+      "kcal": 285,
+      "cuisine": "tex-mex"
+    },
+    {
+      "id": "buffalo-chicken-lettuce-wraps",
+      "name": "Buffalo-Style Chicken Lettuce Wraps",
+      "slots": [
+        "midday",
+        "afternoon"
+      ],
+      "prep_minutes": 6,
+      "no_cook": true,
+      "temp": "cold",
+      "queasy_safe": false,
+      "low_appetite_safe": true,
+      "protein_g": 26,
+      "fiber_g": 4,
+      "kcal": 196,
+      "cuisine": "american"
+    },
+    {
+      "id": "egg-salad-cracker-plate",
+      "name": "Egg Salad & Whole-Grain Crackers Plate",
+      "slots": [
+        "midday",
+        "afternoon",
+        "morning"
+      ],
+      "prep_minutes": 5,
+      "no_cook": true,
+      "temp": "cold",
+      "queasy_safe": true,
+      "low_appetite_safe": true,
+      "protein_g": 21,
+      "fiber_g": 4,
+      "kcal": 314,
+      "cuisine": "american"
+    },
+    {
+      "id": "blueberry-protein-muffin-minis",
+      "name": "Blueberry Protein Muffin Minis",
+      "slots": [
+        "morning",
+        "afternoon",
+        "late"
+      ],
+      "prep_minutes": 22,
+      "no_cook": false,
+      "temp": "warm",
+      "queasy_safe": true,
+      "low_appetite_safe": true,
+      "protein_g": 21,
+      "fiber_g": 5,
+      "kcal": 300,
+      "cuisine": "american"
+    },
+    {
+      "id": "personal-chicken-pizza-flatbread",
+      "name": "Personal Chicken Pizza Flatbread",
+      "slots": [
+        "evening",
+        "midday"
+      ],
+      "prep_minutes": 12,
+      "no_cook": false,
+      "temp": "warm",
+      "queasy_safe": false,
+      "low_appetite_safe": true,
+      "protein_g": 25,
+      "fiber_g": 3,
+      "kcal": 273,
+      "cuisine": "american"
+    },
+    {
+      "id": "sloppy-joe-turkey-mini-sandwich",
+      "name": "Sloppy Joe Turkey Mini Sandwich",
+      "slots": [
+        "evening",
+        "midday"
+      ],
+      "prep_minutes": 16,
+      "no_cook": false,
+      "temp": "warm",
+      "queasy_safe": false,
+      "low_appetite_safe": true,
+      "protein_g": 21,
+      "fiber_g": 6,
+      "kcal": 292,
+      "cuisine": "american"
+    },
+    {
+      "id": "lemon-pepper-chicken-potato-cup",
+      "name": "Lemon-Pepper Chicken Bites & Potato Cup",
+      "slots": [
+        "evening",
+        "midday"
+      ],
+      "prep_minutes": 18,
+      "no_cook": false,
+      "temp": "warm",
+      "queasy_safe": true,
+      "low_appetite_safe": true,
+      "protein_g": 26,
+      "fiber_g": 5,
+      "kcal": 296,
+      "cuisine": "american"
+    }
+  ]
+}

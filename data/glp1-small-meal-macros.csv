@@ -1,0 +1,146 @@
+id,name,prep_minutes,no_cook,temp,queasy_safe,low_appetite_safe,protein_g,fiber_g,kcal
+greek-yogurt-bowl,High-Protein Blueberry Greek Yogurt Bowl,3,True,cold,True,True,19,2,159
+cottage-peaches,High-Protein Cottage Cheese & Peach Bowl,4,True,cold,True,True,22,1,152
+egg-bites,High-Protein Spinach & Mozzarella Egg Bites,12,False,warm,True,True,23,0,221
+turkey-rollups,No-Cook Turkey & Cucumber Roll-Ups,5,True,cold,False,True,21,3,180
+chicken-broth-cup,Gentle Chicken & Rice Soup Cup (Queasy-Safe),6,False,warm,True,True,22,0,168
+shrimp-tacos,Two Shrimp & Avocado Tacos,8,False,warm,False,True,24,6,292
+tuna-cucumber,Tuna & Cucumber Bites,6,True,cold,False,True,25,0,128
+protein-smoothie,Low-Volume Strawberry Protein Smoothie,5,True,cold,True,True,26,2,187
+edamame-cup,Warm Shelled Edamame Cup,6,False,warm,False,True,18,8,189
+salmon-rice-bowl,Salmon & Rice Bowl,7,False,warm,True,True,25,2,294
+banana-almond-yogurt,Banana & Almond Yogurt,4,True,cold,True,True,21,3,249
+maple-oat-yogurt,High-Protein Maple Cinnamon Yogurt Oats (No Powder),3,True,cold,True,True,20,3,197
+raspberry-ricotta,Raspberry Ricotta Cup,3,True,cold,True,True,19,2,261
+cottage-applesauce,High-Protein Apple Cinnamon Cottage Cheese Bowl,3,True,cold,True,True,21,1,150
+cottage-berry-toast,Cottage Cheese & Berry Toast,6,False,room,True,True,18,3,183
+eggs-cheddar,Egg & Cheddar Snack Plate,4,True,cold,True,True,19,0,296
+egg-avocado-toast,Egg & Avocado Toast,6,False,room,False,True,17,4,296
+egg-white-wrap,Egg White & Spinach Wrap,8,False,warm,True,True,22,1,238
+egg-potato-cup,Soft Eggs & Potato Cup,10,False,warm,True,True,19,1,276
+chicken-avocado-wrap,Chicken & Avocado Mini Wrap,6,True,cold,False,True,28,4,284
+chicken-rice-cup,Chicken & Carrot Rice Cup,7,False,warm,True,True,27,1,242
+chicken-potato-bowl,Chicken & Mashed Potato Bowl,8,False,warm,True,True,27,2,203
+chicken-saltines,Shredded Chicken & Saltines (Nausea-Safe Snack),6,True,cold,True,True,26,0,238
+turkey-rice-bowl,Warm Turkey & Rice Bowl,6,False,warm,True,True,21,2,252
+turkey-cheddar-crackers,"Turkey, Cheddar & Crackers",4,True,cold,False,True,18,1,202
+turkey-hummus-wrap,Turkey & Hummus Mini Wrap,5,True,cold,False,True,24,4,281
+tuna-rice-cakes,Tuna & Avocado Rice Cakes,5,True,room,False,True,24,3,230
+salmon-potato,Salmon & Soft Potato Bowl,7,False,warm,True,True,22,1,228
+salmon-corn-cup,Salmon & Sweet Corn Cup,7,False,warm,False,True,24,5,256
+shrimp-rice-cup,Shrimp & Zucchini Rice Cup,8,False,warm,True,True,22,1,255
+tofu-rice-bowl,Soft Tofu & Rice Bowl,8,False,warm,True,True,25,5,341
+tofu-scramble,Tofu & Spinach Scramble,10,False,warm,True,True,24,5,290
+tofu-edamame-bowl,Tofu & Edamame Quinoa Bowl,8,False,warm,False,True,28,8,288
+banana-soy-shake,Banana & Peanut Butter Soy Shake,4,True,cold,True,True,19,4,392
+cocoa-milk-shake,High-Protein Chocolate Shake (No-Cook),4,True,cold,True,True,19,2,213
+banana-hemp-oats,High-Protein Banana & Hemp Yogurt Oats,5,True,cold,True,False,24,4,335
+lentil-carrot-cup,Soft Lentil & Carrot Cup,7,False,warm,True,False,18,17,288
+white-bean-mash,Creamy White Bean & Potato Bowl,8,False,warm,True,False,18,12,327
+pinto-corn-cup,Pinto Bean & Corn Mash,7,False,warm,True,False,18,18,323
+split-pea-mash,Soft Split Pea & Millet Bowl,7,False,warm,True,False,18,18,297
+chickpea-hemp-mash,Chickpea & Hemp Mash,6,True,room,True,False,17,10,365
+black-bean-quinoa,Soft Black Bean & Quinoa Bowl,7,False,warm,True,False,17,16,282
+lentil-pea-soup,High-Fiber Lentil & Pea Soup Cup,8,False,warm,True,False,15,14,248
+white-bean-parmesan,White Beans & Parmesan,8,False,warm,True,True,18,9,256
+white-bean-tomato,White Beans in Tomato Sauce,8,False,warm,False,False,19,13,318
+cottage-pepita-cup,"High-Protein Cottage Cheese, Pepita & Almond Bowl",3,True,cold,False,True,24,2,236
+blueberry-lemon-overnight-oats,High-Protein Blueberry Chia Overnight Oats (No Powder),365,True,cold,True,True,21,7,279
+pumpkin-soy-overnight-oats,High-Protein Pumpkin Maple Overnight Oats (No Powder),365,True,cold,True,True,17,6,334
+pepper-feta-egg-muffins,High-Protein Pepper & Feta Egg Muffins,29,False,warm,False,True,24,1,274
+yogurt-oat-waffles,Greek Yogurt Oat Waffles,20,False,warm,False,True,19,4,275
+apple-hemp-rice-porridge,Apple Hemp Rice Porridge,8,False,warm,True,True,17,4,460
+pumpkin-white-bean-breakfast,Maple Pumpkin & White Bean Breakfast Mash,5,True,cold,True,True,20,12,332
+spinach-chickpea-pancake,Spinach Chickpea Breakfast Pancake,16,False,warm,True,True,17,7,335
+black-bean-breakfast-tostadas,Black Bean Breakfast Tostadas,12,False,warm,False,True,20,19,470
+peach-kefir-breakfast,Peach Kefir Breakfast Blend,4,True,cold,True,True,21,3,216
+chicken-sweet-potato-hash,Chicken & Sweet Potato Breakfast Hash,15,False,warm,False,True,22,4,242
+salmon-egg-scramble,Salmon & Scallion Scramble,9,False,warm,False,True,27,0,267
+pineapple-ginger-tofu-blend,Pineapple Ginger Tofu Blend,5,True,cold,True,True,19,3,211
+maple-chia-pudding,High-Protein Maple Chia Pudding,245,True,cold,True,True,19,8,244
+cocoa-yogurt-mousse,High-Protein Chocolate Greek Yogurt Pudding,10,True,cold,False,True,19,2,154
+banana-ultrafiltered-nice-cream,Banana Nice Cream with Ultrafiltered Milk,5,True,cold,True,True,17,3,209
+strawberry-cheesecake-cup,High-Protein Strawberry Cottage Cheese Cheesecake Cup,5,True,cold,True,True,20,2,181
+chocolate-peanut-shake,Chocolate Peanut Shake,5,True,cold,False,True,22,3,260
+hummus-hemp-snack-plate,"Hummus, Hemp & Cucumber Snack Plate",5,True,cold,False,True,16,7,426
+white-bean-dill-dip,Creamy Dill & White Bean Dip,7,True,cold,True,True,21,11,406
+pineapple-cottage-cup,Pineapple Cottage Cheese Cup,5,True,cold,True,True,21,2,197
+cheddar-apple-turkey-plate,"Apple, Turkey & Cheddar Plate",5,True,cold,False,True,19,2,207
+black-bean-pepita-dip,Black Bean Pepita Dip,7,True,room,True,True,20,15,406
+apple-peanut-hemp-bites,"Apple, Peanut Butter & Hemp Bites",5,True,room,False,True,16,5,409
+smoked-paprika-chicken-dip,Paprika Chicken & White Bean Dip,7,True,cold,False,True,23,7,280
+mango-soy-lassi,Mango Soy Lassi,5,True,cold,True,True,20,3,237
+banana-pepita-shake,Banana Pepita Shake,5,True,cold,True,True,17,4,373
+ricotta-pumpkin-whip,Pumpkin Ricotta Whip,5,True,cold,True,True,18,2,248
+chicken-pickle-rice-stack,Dill Pickle Chicken Rice Cakes,5,True,cold,False,True,23,1,224
+white-bean-feta-salad,"White Bean, Cucumber & Feta Salad",8,True,cold,False,True,18,9,316
+tuna-white-bean-parsley,No-Cook Tuna & White Bean Protein Bowl,6,True,cold,False,True,23,6,235
+chickpea-hummus-lettuce-cups,Chickpea & Hummus Lettuce Cups,8,True,cold,False,True,17,12,358
+black-bean-corn-avocado-salad,"Black Bean, Corn & Avocado Salad",7,True,cold,False,True,18,18,342
+tuna-dill-pickle-wrap,Tuna Dill Pickle Mini Wrap,6,True,cold,False,True,28,2,229
+beet-lentil-feta-cup,"Beet, Lentil & Feta Salad",8,True,cold,False,True,17,11,296
+pinto-cumin-press,Pinto & Cumin Tortilla Fold,9,False,warm,True,True,20,18,443
+rotisserie-chicken-caprese-cup,No-Cook Rotisserie Chicken Caprese Bowl,6,True,cold,False,True,27,1,241
+ginger-lime-shrimp-lettuce,Ginger Lime Shrimp Lettuce Cups,8,True,cold,False,True,20,1,162
+chicken-pinto-stuffed-potato,Chicken & Pinto Stuffed Potato,12,False,warm,False,True,26,7,280
+kidney-bean-paprika-smash,Kidney Bean & Paprika Rice Cakes,5,True,room,True,True,19,13,380
+tofu-cucumber-quinoa-salad,"Tofu, Cucumber & Quinoa Salad",8,True,cold,False,True,21,4,262
+chicken-tortilla-soup,Small Chicken Tortilla Soup,16,False,warm,False,True,26,3,251
+kidney-bean-minestrone,Kidney Bean Minestrone Cup,21,False,warm,False,True,17,15,354
+tofu-miso-soup,Tofu & Spinach Miso Soup,10,False,warm,True,True,19,4,176
+butternut-lentil-soup,Butternut & Lentil Soup,13,False,warm,True,True,18,16,312
+summer-white-bean-basil-soup,White Bean & Basil Soup,12,False,warm,True,True,19,11,326
+pinto-sweet-corn-chowder,Pinto & Sweet Corn Chowder,12,False,warm,True,True,18,16,359
+lemon-chicken-orzo-cup,Lemon Chicken & Orzo Soup,13,False,warm,False,True,27,1,221
+lentil-tomato-cumin-soup,Tomato Cumin Lentil Soup,18,False,warm,False,True,17,15,282
+sheet-pan-paprika-chicken,Sheet-Pan Paprika Chicken & Peppers,34,False,warm,False,True,25,3,228
+sheet-pan-lemon-salmon,Sheet-Pan Salmon & Broccoli,30,False,warm,False,True,26,3,324
+turkey-black-bean-chili,One-Pot Turkey & Black Bean Chili,27,False,warm,False,True,26,11,346
+turkey-corn-skillet,"Turkey, Corn & Pepper Skillet",20,False,warm,False,True,23,2,261
+ginger-turkey-rice-skillet,Ginger Turkey & Rice Skillet,20,False,warm,False,True,25,2,351
+sheet-pan-chicken-sweet-potato,Sheet-Pan Chicken & Sweet Potato,40,False,warm,False,True,25,4,279
+tomato-basil-cod-skillet,Tomato Basil Cod Skillet,21,False,warm,False,True,23,3,188
+mustard-pork-green-beans,Mustard Pork & Green Bean Skillet,22,False,warm,False,True,25,2,191
+turkey-meatball-tomato-bake,Turkey Meatballs in Tomato Sauce,33,False,warm,False,True,27,4,308
+lemon-white-bean-skillet,Lemon White Bean & Spinach Skillet,10,False,warm,True,True,20,11,336
+lentil-cornmeal-bowl,Creamy Polenta & Lentils,19,False,warm,True,True,16,14,341
+tex-mex-lentil-sweet-potato,Lentil & Sweet Potato Chili Bowl,23,False,warm,False,True,20,18,390
+ginger-chickpea-rice,Ginger Chickpea & Rice Skillet,10,False,warm,True,True,16,10,414
+pinto-bean-cornmeal-skillet,Pinto Bean & Pepper Cornmeal Bowl,20,False,warm,False,True,18,16,407
+white-bean-skillet-tomato-eggs,Egg & White Bean Tomato Skillet,18,False,warm,False,True,23,8,351
+miso-salmon-foil-packet,Miso Salmon & Green Beans,26,False,warm,False,True,25,2,289
+cottage-cheese-pancakes,High-Protein Cottage Cheese Pancakes (Small Batch),14,False,warm,True,True,24,3,280
+proffee-iced-coffee-shake,High-Protein Iced Coffee Shake (No Powder),4,True,cold,False,True,23,0,185
+chocolate-cottage-pudding,Chocolate Cottage Cheese Protein Pudding,5,True,cold,True,True,24,4,184
+everything-bagel-cottage-bowl,Savory Everything Bagel Cottage Cheese Bowl,5,True,cold,False,True,24,2,187
+smoked-salmon-cottage-rice-cakes,Smoked Salmon & Cottage Cheese Rice Cakes,5,True,cold,False,True,26,1,225
+pb-yogurt-dip-apples,Peanut Butter Greek Yogurt Dip with Apple Slices,4,True,cold,True,True,21,4,255
+turkey-egg-white-breakfast-sandwich,Mini Turkey & Egg White Breakfast Sandwich,10,False,warm,True,True,25,2,284
+ginger-chicken-broth-mug,Gentle Ginger Chicken Broth Sipping Mug,6,False,warm,True,True,18,0,104
+lemon-ginger-egg-drop-soup,Lemon-Ginger Egg Drop Soup Cup,8,False,warm,True,True,18,0,146
+beef-zucchini-skillet,Lean Ground Beef & Zucchini Skillet (Two-Plate),18,False,warm,False,True,27,4,262
+beef-taco-bowl,"Lean Beef Taco Bowl (One Kitchen, Two Plates)",16,False,warm,False,True,28,9,306
+beef-sweet-potato-hash,Ground Beef & Sweet Potato Mini Hash,22,False,warm,False,True,26,5,302
+greek-chicken-meatballs-tzatziki,Mini Greek Chicken Meatballs with Tzatziki,25,False,warm,False,True,28,2,272
+air-fryer-tofu-edamame-bowl,Crispy Air-Fryer Tofu & Edamame Mini Bowl,18,False,warm,False,True,28,7,332
+tuscan-white-bean-chicken-soup,Creamy Tuscan White Bean & Chicken Soup,18,False,warm,False,True,28,9,288
+rotisserie-chicken-salad-cups,5-Minute Rotisserie Chicken Salad Lettuce Cups,5,True,cold,True,True,25,1,138
+hot-honey-beef-sweet-potato-bowl,Hot Honey Beef & Cottage Cheese Sweet Potato Mini Bowl,22,False,warm,False,True,26,5,322
+mini-turkey-cheeseburger-sliders,Mini Turkey Cheeseburger Sliders,15,False,warm,False,True,28,5,366
+air-fryer-chicken-tenders-snack-plate,Air-Fryer Chicken Tenders Snack Plate,18,False,warm,True,True,27,3,215
+high-protein-mac-cheese-cup,High-Protein Mac & Cheese Cup,15,False,warm,True,True,29,6,386
+turkey-meatloaf-muffins,Turkey Meatloaf Muffins,28,False,warm,False,True,26,6,283
+chicken-pot-pie-soup-cup,Chicken Pot Pie Soup Cup,16,False,warm,True,True,27,6,313
+bbq-pulled-chicken-mini-sandwich,BBQ Pulled Chicken Mini Sandwich,8,False,warm,False,True,24,4,242
+chicken-parmesan-mini-bake,Chicken Parmesan Mini Bake,22,False,warm,False,True,28,3,269
+turkey-baked-ziti-mini-cup,Turkey Baked Ziti Mini Cup,24,False,warm,False,True,30,6,414
+tuna-noodle-casserole-mini-cup,Tuna Noodle Casserole Mini Cup,18,False,warm,True,True,30,6,347
+creamy-chicken-casserole-mini-bake,Creamy Chicken Casserole Mini Bake,18,False,warm,True,True,25,1,208
+chicken-cheese-mini-quesadilla,Chicken & Cheese Mini Quesadilla,8,False,warm,False,True,28,3,302
+chicken-fajita-mini-skillet,Chicken Fajita Mini Skillet,18,False,warm,False,True,26,5,285
+buffalo-chicken-lettuce-wraps,Buffalo-Style Chicken Lettuce Wraps,6,True,cold,False,True,26,4,196
+egg-salad-cracker-plate,Egg Salad & Whole-Grain Crackers Plate,5,True,cold,True,True,21,4,314
+blueberry-protein-muffin-minis,Blueberry Protein Muffin Minis,22,False,warm,True,True,21,5,300
+personal-chicken-pizza-flatbread,Personal Chicken Pizza Flatbread,12,False,warm,False,True,25,3,273
+sloppy-joe-turkey-mini-sandwich,Sloppy Joe Turkey Mini Sandwich,16,False,warm,False,True,21,6,292
+lemon-pepper-chicken-potato-cup,Lemon-Pepper Chicken Bites & Potato Cup,18,False,warm,True,True,26,5,296
